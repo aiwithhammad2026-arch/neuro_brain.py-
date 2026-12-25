@@ -1,0 +1,15 @@
+# Generated outputs
+brain.html
+*.mp4
+*.webm
+*.obj
+
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
